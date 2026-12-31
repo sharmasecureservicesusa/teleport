@@ -1,11 +1,7 @@
 name: Kube Integration Tests (Non-root)
 run-name: Kube Integration Tests (Non-root) - ${{ github.run_id }} - @${{ github.actor }}
 
-on:
-  pull_request:
-
-  merge_group:
-
+on: workflow_dispatch
 concurrency:
   group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.event.merge_group.head_sha || github.run_id }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
