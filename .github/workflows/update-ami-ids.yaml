@@ -1,21 +1,7 @@
 ---
 name: Update AMI IDs
 
-on:
-  workflow_dispatch:
-    inputs:
-      version:
-        required: true
-        type: string
-        description: Release version tag (ex. 12.1.0)
-
-  workflow_call:
-    inputs:
-      version:
-        required: true
-        type: string
-        description: Release version tag (ex. 12.1.0)
-
+on: workflow_dispatch
 permissions:
   contents: write
   pull-requests: write
