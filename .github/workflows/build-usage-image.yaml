@@ -1,7 +1,5 @@
 name: build-usage-image
-on:
-  release:
-    types: ["published"]
+on: workflow_dispatch
 permissions:
   contents: read
   id-token: write
