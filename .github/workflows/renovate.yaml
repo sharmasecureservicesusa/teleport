@@ -1,13 +1,7 @@
 # This workflow runs Renovate to keep the Go toolchain version up to date.
 # It is scheduled to run weekly and can also be triggered manually.
 name: Renovate
-on:
-  schedule:
-    - cron: '0 7 * * 3' # Every Wednesday at 7 AM UTC
-  workflow_dispatch: {}
-
-# Renovate authenticates with a GitHub App installation token. The default
-# GitHub token is only used to read the repository contents for checkout.
+on: workflow_dispatch
 permissions:
   contents: read
   id-token: write
