@@ -1,11 +1,7 @@
 ---
 name: Post-release
 
-on:
-  release:
-    types: [released] # released does not include prereleases
-  workflow_dispatch:
-
+on: workflow_dispatch
 permissions:
   contents: write
   pull-requests: write
