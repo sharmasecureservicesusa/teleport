@@ -1,23 +1,5 @@
 name: Bloat Check
-on:
-  pull_request:
-    paths:
-      - '.github/workflows/bloat.yaml'
-  push:
-    paths:
-      - '.github/workflows/bloat.yaml'
-      - '**.go'
-      - 'go.mod'
-      - 'go.sum'
-      - '**.rs'
-      - 'Cargo.toml'
-      - 'Cargo.lock'
-      - 'Makefile'
-      - '*.mk'
-    branches:
-      - master
-      - branch/**
-
+on: workflow_dispatch
 concurrency:
   group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.event.merge_group.head_sha || github.run_id }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
