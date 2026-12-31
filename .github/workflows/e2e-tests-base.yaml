@@ -1,41 +1,6 @@
 name: E2E Tests (Base)
 
-on:
-  workflow_call:
-    inputs:
-      oss-repository:
-        description: 'OSS repository to checkout (leave empty for current repo)'
-        type: string
-        default: ''
-      enterprise-path:
-        description: 'Path to checkout enterprise repo into (leave empty to skip)'
-        type: string
-        default: ''
-      build-dir:
-        description: 'Directory containing built binaries'
-        type: string
-        required: true
-      e2e-dir:
-        description: 'Directory containing e2e tests'
-        type: string
-        required: true
-      build-logs-dir:
-        description: 'Directory containing build logs'
-        type: string
-        required: true
-      type-check-package:
-        description: 'pnpm package name for e2e type-check'
-        type: string
-        required: true
-      build-command:
-        description: 'Command to build Teleport binaries'
-        type: string
-        required: true
-      license-file:
-        description: 'Path to license file for test runner (leave empty for none)'
-        type: string
-        default: ''
-
+on: workflow_dispatch
 jobs:
   build:
     name: Build Teleport
