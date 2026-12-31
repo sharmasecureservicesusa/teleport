@@ -10,9 +10,7 @@
 #
 # Note both workflows must have the same name.
 name: Flaky Tests Detector
-on:
-  merge_group:
-
+on: workflow_dispatch
 jobs:
   test:
     name: Flaky Tests Detector
