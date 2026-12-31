@@ -1,8 +1,6 @@
 name: Update E2E PR Comment
 
-on:
-  workflow_call: {}
-
+on: workflow_dispatch
 jobs:
   update-pr-comment:
     name: Update PR comment
