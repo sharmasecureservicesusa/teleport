@@ -1,14 +1,5 @@
 name: Docs Preview
-on:
-  pull_request:
-    paths:
-      - 'docs/**'
-      - .github/workflows/docs-amplify.yaml
-      - .github/scripts/preview-links.js
-      - .github/scripts/post-preview-links.js
-  workflow_dispatch:
-
-# Default to no permissions; each job grants only what it needs.
+on: workflow_dispatch
 permissions: {}
 
 jobs:
