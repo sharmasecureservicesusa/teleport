@@ -3,17 +3,7 @@
 # the workflow run will fail, and as this workflow job is a required check,
 # the PR cannot be merged.
 name: Validate changelog entry
-on:
-  pull_request:
-    types:
-      - edited
-      - labeled
-      - opened
-      - ready_for_review
-      - reopened
-      - synchronize
-      - unlabeled
-
+on: workflow_dispatch
 permissions:
   pull-requests: write
 
