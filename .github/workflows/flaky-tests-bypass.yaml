@@ -10,11 +10,7 @@
 name: Flaky Tests Detector
 run-name: Flaky Tests Detector
 
-on:
-  pull_request:
-    paths-ignore:
-      - '**.go'
-      - '.github/workflows/flaky-tests.yaml'
+on: workflow_dispatch
 jobs:
   test:
     name: Flaky Tests Detector
